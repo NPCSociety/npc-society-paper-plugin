@@ -1,0 +1,19 @@
+name: NpcSociety
+version: ${version}
+main: com.npcsociety.plugin.NpcSocietyPlugin
+api-version: '1.20'
+description: Agentic, voice-enabled Minecraft NPCs
+author: NPC Society Team
+website: https://github.com/npcsociety
+
+commands:
+  society:
+    description: NPC Society management commands
+    usage: /<command> <subcommand> [args]
+    permission: npcsociety.admin
+
+permissions:
+  npcsociety.admin:
+    description: Full access to NPC Society commands
+    default: op
+

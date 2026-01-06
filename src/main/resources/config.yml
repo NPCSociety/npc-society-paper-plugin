@@ -1,0 +1,27 @@
+# NPC Society Plugin Configuration
+
+# Daemon connection settings
+daemon:
+  # Host where the daemon is running
+  host: "localhost"
+  # Port the daemon is listening on
+  port: 50051
+  # Connection timeout in seconds
+  timeout: 10
+  # Whether to automatically reconnect on disconnect
+  auto-reconnect: true
+  # Reconnect delay in seconds
+  reconnect-delay: 5
+
+# Logging settings
+logging:
+  # Log level for plugin messages (INFO, DEBUG, WARNING)
+  level: INFO
+  # Whether to log gRPC messages (verbose)
+  log-grpc: false
+
+# Debug settings
+debug:
+  # Enable debug mode
+  enabled: false
+
